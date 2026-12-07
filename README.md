@@ -1,70 +1,69 @@
 <div align="center">
 
-<img src="assets/icon.png" width="112" alt="MORPH WRLD Rift Vault icon" />
+<img src="assets/eclipse-refined.png" width="172" alt="Rift Vault Eclipse logo" />
 
-# MORPH WRLD // RIFT VAULT
+# RIFT VAULT
 
-**A personal MORPH WRLD account hub for League of Legends, Teamfight Tactics, VALORANT, Steam, Epic Games, and EA app / Origin.**
-One-click access, current Riot ranks, separate platform vaults, and passwords kept in Windows Credential Manager.
+**One vault for your gaming accounts.**<br />
+League of Legends · Teamfight Tactics · VALORANT · Steam · Epic Games · EA app
 
-![Windows](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-9867ff)
-[![License: MIT](https://img.shields.io/badge/license-MIT-b47dff)](LICENSE)
+[![Download latest release](https://img.shields.io/github/v/release/sdkzew/MW-Accounts-Hub?label=DOWNLOAD&color=9867ff&style=for-the-badge)](https://github.com/sdkzew/MW-Accounts-Hub/releases/latest)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-292332?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-b47dff?style=for-the-badge)](LICENSE)
 
-<img src="docs/screenshots/main.png" alt="MORPH WRLD Rift Vault account dashboard" width="960" />
+<img src="docs/screenshots/v1.4.0/accounts.png" alt="Rift Vault v1.4.0 account library" width="960" />
+
+<sub>Rift Vault v1.4.0 · Demo account library · Windows desktop</sub>
 
 </div>
 
-> This is an independent MORPH WRLD project for personal account management.
-> It is not an official Riot Games, Valve, Epic Games, EA, or OP.GG product.
+> Rift Vault is an independent, local-first account manager. It is not affiliated with Riot Games, Valve, Epic Games, EA, or OP.GG.
 
 ## Features
 
-- **One-click login.** Press **Log in** and Rift Vault opens the Riot Client, enters your credentials and launches the game: League of Legends, or Teamfight Tactics in TFT mode.
-- **LoL and TFT ranks.** Current rank, LP, level and last season's (or last set's) rank are pulled from OP.GG. Switch between modes with one click.
-- **Riot game picker.** Choose League of Legends, Teamfight Tactics, or VALORANT from one compact Riot menu; every option uses the same protected Riot account vault.
-- **Steam vault.** Store separate Steam accounts, switch the desktop client with one click, and keep Steam Guard in the normal login flow.
-- **Other platforms.** Keep separate Epic Games and EA app / Origin accounts, open the matching client, and securely copy credentials when needed.
-- **Deliberate platform picker.** Riot, Steam, and Others open a menu first; the active vault changes only after you choose the game or platform.
-- **Auto refresh.** Ranks update in the background on your schedule, every 30 minutes by default.
-- **Duo finder.** The *Friend elo* filter shows which of your accounts can play ranked with a friend of a given rank.
-- **Safe by design.** Passwords live in Windows Credential Manager and never reach the interface. A copied password is wiped from the clipboard after 30 seconds.
-- **Made for daily use.** Launch with Windows, start minimized, keyboard shortcuts, import/export, and 6 languages (English, Türkçe, Deutsch, Español, Français, Português).
+- **Multi-platform vaults:** Riot (League, TFT and VALORANT), Steam, Epic Games and EA app; separate account libraries and launcher integration.
+- **Account insights:** public OP.GG ranks, recent matches, individual account dashboards and detailed match scoreboards.
+- **Premium appearance:** refreshed Eclipse branding, cards or list view, six customizable themes, animated startup and optional Christmas snow.
+- **Smart restrictions:** recognizes visible Riot penalty notices when supported, saves confirmed records and tracks cooldowns. Manual review remains available.
+- **Updates and changelog:** check the stable GitHub release, view release notes and download integrity-checked Windows executables.
+- **Import & Export tutorials:** guided Riot JSON backups and restore workflow with explicit plaintext-password warnings.
+- **Local-first security:** credentials stored in Windows Credential Manager; no cloud account sync. Supports seven languages including Romanian.
 
-## Screenshots
+## Screenshots — v1.4.0
+
+All screenshots are captured from the current interface with fictional demo accounts. The update-center preview uses the published GitHub release metadata.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/riot-menu.png" alt="Riot game chooser" /><br /><sub><b>Riot chooser:</b> League, TFT, or VALORANT.</sub></td>
-    <td width="50%"><img src="docs/screenshots/valorant.png" alt="VALORANT account vault" /><br /><sub><b>VALORANT view:</b> launch the selected Riot account into VALORANT.</sub></td>
+    <td width="50%"><img src="docs/screenshots/v1.4.0/cards.png" alt="Account cards and rankings" /><br /><sub><b>Cards:</b> compact or visual account library.</sub></td>
+    <td width="50%"><img src="docs/screenshots/v1.4.0/dashboard.png" alt="Riot account dashboard" /><br /><sub><b>Account insights:</b> recent matches and performance statistics.</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/screenshots/others-menu.png" alt="Other platform chooser" /><br /><sub><b>Platform chooser:</b> select Epic Games or EA app / Origin before changing vaults.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/steam.png" alt="Steam vault" /><br /><sub><b>Steam:</b> dedicated account library.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/appearance.png" alt="Appearance and theme customization" /><br /><sub><b>Appearance:</b> presets and custom colors.</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/screenshots/steam.png" alt="Steam account vault" /><br /><sub><b>Steam Vault:</b> locally stored Steam accounts with one-click client switching.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/updates.png" alt="Updates and changelog" /><br /><sub><b>Updates:</b> current version and published release notes.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/restriction.png" alt="Example Riot restriction tracker" /><br /><sub><b>Restrictions:</b> example notice, history and cooldown.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/epic.png" alt="Epic Games account vault" /><br /><sub><b>Epic Games Vault:</b> local credentials with secure copy and launcher access.</sub></td>
-    <td width="50%"><img src="docs/screenshots/ea.png" alt="EA app and Origin account vault" /><br /><sub><b>EA app / Origin Vault:</b> a separate account list for EA identities.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/transfer-guide.png" alt="Import guide" /><br /><sub><b>Transfer guide:</b> step-by-step Riot JSON backup instructions.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/romanian.png" alt="Romanian account library" /><br /><sub><b>Romanian:</b> localized workspace and menus.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/login.gif" alt="Step-by-step login progress" /><br /><sub><b>Login, step by step:</b> opening the Riot Client, entering credentials, launching the game.</sub></td>
-    <td width="50%"><img src="docs/screenshots/list.png" alt="Compact list view" /><br /><sub><b>List view</b> for many accounts.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/onboarding.png" alt="First-launch introduction" /><br /><sub><b>Quick introduction:</b> a one-time tour for new users.</sub></td>
+    <td><img src="docs/screenshots/v1.4.0/winter.png" alt="Christmas interface" /><br /><sub><b>Winter edition:</b> optional festive logo and snowfall.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/add.png" alt="Add account panel" /><br /><sub><b>Add one account or paste many at once.</b></sub></td>
-    <td><img src="docs/screenshots/settings.png" alt="Settings" /><br /><sub><b>Settings:</b> startup, refresh interval, login method, updates.</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="docs/screenshots/menu.png" alt="Account context menu" /><br /><sub><b>Right-click</b> an account for its profile, editing and deletion.</sub></td>
+    <td colspan="2"><img src="docs/screenshots/v1.4.0/launch.png" alt="Animated Eclipse startup screen" /><br /><sub><b>Startup:</b> animated Eclipse reveal.</sub></td>
   </tr>
 </table>
 
 ## Installation
 
-1. Download and run **`MW - Accounts Hub.exe`** from the latest GitHub Release.
-2. You can move the executable anywhere you like, such as `Documents\MORPH WRLD`.
-3. On first launch Windows SmartScreen may say *"Windows protected your PC"*, because the app is not code-signed. Click **More info → Run anyway**.
+1. Download **[RIFT-VAULT-v1.4.0.exe](https://github.com/sdkzew/MW-Accounts-Hub/releases/download/v1.4.0/RIFT-VAULT-v1.4.0.exe)** from the [latest GitHub release](https://github.com/sdkzew/MW-Accounts-Hub/releases/latest).
+2. Save the portable executable somewhere convenient and verify its published SHA-256 digest before running it.
+3. Rift Vault is not code-signed. Follow your device's security rules; only run the build if you trust the publisher.
 
 **Requirements:** Windows 10 or 11 with Microsoft Edge WebView2. WebView2 ships with Windows 11 and current Windows 10. If the window stays blank, install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
@@ -137,8 +136,8 @@ Click **Others** and choose **Epic Games** or **EA app / Origin**. Each platform
 
 | Setting | Description |
 |---|---|
-| Language | English, Türkçe, Deutsch, Español, Français (follows your system language by default) |
-| Launch when Windows starts | Opens MORPH WRLD Rift Vault when you sign in to Windows; optionally **start minimized** |
+| Language | English, Türkçe, Deutsch, Español, Français, Português, Română (follows your system language by default) |
+| Launch when Windows starts | Opens Rift Vault when you sign in to Windows; optionally **start minimized** |
 | Refresh ranks automatically | On/off and interval in minutes (default 30) |
 | Login method | *Open the Riot Client and sign in* (default) or *Type into the previous window* |
 | Launch the game after signing in | Starts the selected League, TFT, or VALORANT product once sign-in is confirmed |
@@ -156,7 +155,8 @@ Click **Others** and choose **Epic Games** or **EA app / Origin**. Each platform
 | `Ctrl+R` / `F5` | Refresh ranks |
 | `Ctrl+1` … `Ctrl+6` | League / TFT / VALORANT / Steam / Epic Games / EA app |
 | `Ctrl+,` | Settings |
-| Double-click | Edit an account |
+| Click / Enter on a Riot account | Open its account dashboard |
+| Double-click a Steam / other account | Edit the account |
 | Right-click | All actions |
 
 ## Privacy and security
@@ -164,7 +164,7 @@ Click **Others** and choose **Epic Games** or **EA app / Origin**. Each platform
 - **Passwords** are stored in **Windows Credential Manager** (separate services for Riot, Steam, and other launchers). They are never written to the app's data files and never sent to the interface. Copying and login happen in the native backend.
 - **Clipboard:** copied passwords are cleared after 30 seconds, and the clipboard is cleared after every automatic login.
 - **Exports** (`Export`) contain passwords in **plain text**. The app warns you before exporting; keep such files private.
-- **Network:** the app contacts OP.GG for public Riot rank data and the Riot Client's local API for sign-in state. Steam login is handed directly to the installed Steam desktop client. There is no telemetry and no MORPH WRLD account server.
+- **Network:** the app contacts OP.GG for public Riot rank data, the Riot Client for sign-in state, and GitHub for release checks/downloads. Steam login is handled by the installed Steam desktop client. There is no telemetry or account sync server.
 - **Local data** is stored in `%APPDATA%\MORPH-WRLD-Rift-Vault\`:
 
   | File | Contents |
@@ -186,6 +186,8 @@ Click **Others** and choose **Epic Games** or **EA app / Origin**. Each platform
 
 ## Building from source
 
+The published Windows executable is the current release build. The repository's tagged source may be older than that executable; use the release download for the latest app.
+
 Requirements: [Rust](https://rustup.rs) (MSVC toolchain), [Node.js](https://nodejs.org) 20+, and the Visual Studio C++ Build Tools.
 
 ```bash
@@ -204,9 +206,9 @@ npx tauri build --no-bundle  # build target/release/MorphWrldRiftVault.exe
 
 ## License and disclaimer
 
-MORPH WRLD Rift Vault is released under the [MIT License](LICENSE).
+Rift Vault is released under the [MIT License](LICENSE).
 
-MORPH WRLD Rift Vault isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, League of Legends, Teamfight Tactics, and VALORANT are trademarks or registered trademarks of Riot Games, Inc. Rank data is provided by OP.GG; this project is not affiliated with OP.GG.
+Rift Vault isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, League of Legends, Teamfight Tactics, and VALORANT are trademarks or registered trademarks of Riot Games, Inc. Rank data is provided by OP.GG; this project is not affiliated with OP.GG.
 
 Steam is a trademark of Valve Corporation. This project is not affiliated with or endorsed by Valve.
 
