@@ -60,7 +60,7 @@ impl RankFetcher {
     /// Fetch recent League matches only when the UI expands an account row.
     /// OP.GG publishes this data as schema.org JSON-LD in the profile page,
     /// which is less coupled to their private web API than client endpoints.
-    pub fn fetch_recent_games(&self, account: &Account) -> Result<Vec<RecentGame>, ()> {
+    pub fn fetch_recent_games(&self, account: &Account) -> Result<Vec<RecentGame>, Reason> {
         if account.name.trim().is_empty() {
             return Ok(Vec::new());
         }
@@ -68,7 +68,6 @@ impl RankFetcher {
         self.fetch_page(&url)
             .map(|body| self.parse_recent_games_from_opgg(&body))
             .inspect_err(|reason| logging::record(Event::RankFetchFailed, *reason))
-            .map_err(|_| ())
     }
 
     /// Parse the schema.org `ItemList` identified by `#recent-games`.
